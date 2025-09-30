@@ -19,17 +19,15 @@ Small, production-ready pipeline that takes a long MP3/WAV (e.g., a noisy Farsi 
 ## 🧩 Pipeline at a glance
 
 Input audio
-   ↓
+
 Phase 1: Preprocess (16k mono + normalization + metadata)
 
-   ↓
-   
 Phase 2: VAD (speech segments & pauses)
-   ↓
+
 Phase 3: Cut-point picking (min/target/max windowing)
-   ↓
+
 Phase 4: Cutting (export mp3/wav)
-   ↓
+
 Phase 5 (optional): ASR (per-chunk results)
 
 ---
