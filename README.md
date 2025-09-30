@@ -1,6 +1,4 @@
-# SokhanSplit
-
-🎙 Voice Segmentation → 🔊 VAD → ✂️ Cut → (Optional) 🗣 ASR
+# SokhanSplit (🎙 Voice Segmentation → 🔊 VAD → ✂️ Cut → (Optional) 🗣 ASR)
 
 Small, production-ready pipeline that takes a long MP3/WAV (e.g., a noisy Farsi talk) and turns it into clean, sentence-safe chunks of ~30–50s using:
 
