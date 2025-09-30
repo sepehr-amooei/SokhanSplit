@@ -52,7 +52,6 @@ ffmpeg -version
 ---
 
 ## 🗂 Project structure
-
 .
 ├── main.py                 # CLI runner & JSON export
 ├── config.py               # PipelineConfig + artifact paths
@@ -62,11 +61,9 @@ ffmpeg -version
 ├── phase3_cutpoints.py     # Phase 3 (cut planning)
 ├── phase4_cut.py           # Phase 4 (export mp3/wav)
 ├── asr_client.py           # Optional Phase 5 (ASR)
-├── /silero_offline
 ├── tests/
 │   ├── test_phase1.py
 │   ├── test_phase2.py
-│   ├── test_phase3.py
 │   └── test_phase4.py
 └── README.md
 
